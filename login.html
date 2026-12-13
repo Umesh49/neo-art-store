@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeoArt | Login</title>
+    <link rel="stylesheet" href="styles/auth.css" />
+  </head>
+  <body>
+    <nav class="login-navbar">
+      <div class="login-container">
+        <a class="login-brand" href="index.html">
+          <span class="login-neon-text">Neo</span>
+          <span class="login-gradient-text">Art</span>
+        </a>
+        <ul class="login-nav-menu">
+          <li class="login-nav-item">
+            <a class="login-nav-link" href="index.html">Home</a>
+          </li>
+          <li class="login-nav-item">
+            <a class="login-nav-link" href="products.html">Products</a>
+          </li>
+          <li class="login-nav-item">
+            <a class="login-nav-link active" href="login.html">Login</a>
+          </li>
+          <li class="login-nav-item">
+            <a class="login-nav-link" href="register.html">Register</a>
+          </li>
+          <li class="login-nav-item">
+            <a class="login-nav-link" href="cart.html">Cart</a>
+          </li>
+          <li class="login-nav-item">
+            <a class="login-nav-link" href="admin.html">Admin</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="login-section">
+      <div class="login-container">
+        <div class="login-row">
+          <div class="login-col">
+            <div class="login-card">
+              <div class="login-header">
+                <h2 class="login-title">Login to Your Account</h2>
+                <p class="login-subtitle">
+                  Welcome back! Enter your credentials to access your account.
+                </p>
+              </div>
+              <form class="login-form">
+                <div class="login-form-group">
+                  <label for="login-email" class="login-label">Email Address</label>
+                  <div class="login-input-group">
+                    <span class="login-input-icon">📧</span>
+                    <input type="email" id="login-email" class="login-input" placeholder="your@email.com" required>
+                  </div>
+                </div>
+                <div class="login-form-group">
+                  <label for="login-password" class="login-label">Password</label>
+                  <div class="login-input-group">
+                    <span class="login-input-icon">🔒</span>
+                    <input type="password" id="login-password" class="login-input" placeholder="••••••••" required>
+                  </div>
+                </div>
+                <div class="login-form-group login-options">
+                  <div class="login-remember">
+                    <input type="checkbox" id="login-remember" class="login-checkbox">
+                    <label for="login-remember" class="login-checkbox-label">Remember me</label>
+                  </div>
+                  <a href="#" class="login-forgot-password">Forgot password?</a>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+                <div class="login-switch">
+                  <p>Don't have an account? <a href="register.html" class="login-switch-link">Register</a></p>
+                </div>
+              </form>
+              <div class="login-social">
+                <div class="login-divider"><span>OR</span></div>
+                <div class="login-social-buttons">
+                  <button class="login-social-btn">Google</button>
+                  <button class="login-social-btn">Facebook</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="login-footer">
+      <div class="login-container">
+        <div class="login-footer-row">
+          <div class="login-footer-col">
+            <h5 class="login-gradient-text">NeoArt</h5>
+            <p>
+              Bringing the future to your walls with cutting-edge digital art and futuristic posters.
+            </p>
+            <div class="login-social-icons">
+              <a href="#" class="login-social-icon">F</a>
+              <a href="#" class="login-social-icon">I</a>
+              <a href="#" class="login-social-icon">T</a>
+              <a href="#" class="login-social-icon">P</a>
+            </div>
+          </div>
+          <div class="login-footer-col">
+            <h5 class="login-footer-heading">Products</h5>
+            <ul class="login-footer-links">
+              <li><a href="products.html">All Products</a></li>
+              <li><a href="products.html">New Arrivals</a></li>
+              <li><a href="products.html">Featured</a></li>
+              <li><a href="products.html">Collections</a></li>
+            </ul>
+          </div>
+          <div class="login-footer-col">
+            <h5 class="login-footer-heading">Account</h5>
+            <ul class="login-footer-links">
+              <li><a href="login.html">Login</a></li>
+              <li><a href="register.html">Register</a></li>
+              <li><a href="cart.html">View Cart</a></li>
+              <li><a href="#">Track Order</a></li>
+            </ul>
+          </div>
+          <div class="login-footer-col">
+            <h5 class="login-footer-heading">Contact Us</h5>
+            <ul class="login-footer-links login-contact-links">
+              <li>1 Royal Mile, Edinburgh, Scotland, UK</li>
+              <li>info@neoart.com</li>
+              <li>+44 7700 900123</li>
+            </ul>
+          </div>
+        </div>
+        <hr class="login-footer-divider">
+        <div class="login-footer-bottom">
+          <div class="login-footer-bottom-left">
+            <p>&copy; 2025 NeoArt. All rights reserved.</p>
+          </div>
+          <div class="login-footer-bottom-right">
+            <ul class="login-footer-bottom-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

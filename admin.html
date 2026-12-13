@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeoArt | Admin Dashboard</title>
+  <link rel="stylesheet" href="styles/admin.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <nav class="admin-navbar">
+      <div class="admin-navbar-container">
+        <a href="index.html" class="admin-brand">
+          <span class="admin-neon-text">Neo</span>
+          <span class="admin-gradient-text">Art</span>
+        </a>
+        <ul class="admin-nav-menu">
+          <li class="admin-nav-item"><a href="index.html" class="admin-nav-link">Visit Site</a></li>
+          <li class="admin-nav-item"><a href="admin.html" class="admin-nav-link active">Admin</a></li>
+          <li class="admin-nav-item"><a href="login.html" class="admin-nav-link">Logout</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="admin-page-header">
+      <h1 class="admin-header-title">Admin Dashboard</h1>
+      <nav class="admin-breadcrumb">
+        <a href="index.html" class="admin-breadcrumb-link">Visit Site</a>
+        <span class="admin-breadcrumb-sep">/</span>
+        <span class="admin-breadcrumb-current">Admin</span>
+      </nav>
+    </div>
+  </header>
+  <main class="admin-dashboard">
+    <div class="admin-dashboard-container">
+      <aside class="admin-side-container">
+        <h4 class="admin-sidebar-title">Dashboard</h4>
+        <ul class="admin-sidebar-menu">
+          <li class="admin-sidebar-item"><a href="#admin-products" class="admin-sidebar-link">Products</a></li>
+          <li class="admin-sidebar-item"><a href="#admin-add-product" class="admin-sidebar-link">Add Product</a></li>
+          <li class="admin-sidebar-item"><a href="#admin-orders" class="admin-sidebar-link">Orders</a></li>
+          <li class="admin-sidebar-item"><a href="#admin-customers" class="admin-sidebar-link">Customers</a></li>
+        </ul>
+      </aside>
+      <section class="admin-content-container">
+        <section id="admin-products">
+          <div class="admin-glass-card">
+            <h4 class="admin-section-title">Product Management</h4>
+            <div class="admin-table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Image</th>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td><img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000" alt="Cyberpunk City" class="admin-thumbnail"></td>
+                    <td>Cyberpunk City</td>
+                    <td>Cyberpunk</td>
+                    <td>£89.99</td>
+                    <td>
+                      <button class="admin-btn admin-btn-edit">Edit</button>
+                      <button class="admin-btn admin-btn-delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td><img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?q=80&w=1000" alt="Digital Dreams" class="admin-thumbnail"></td>
+                    <td>Digital Dreams</td>
+                    <td>Abstract</td>
+                    <td>£75.99</td>
+                    <td>
+                      <button class="admin-btn admin-btn-edit">Edit</button>
+                      <button class="admin-btn admin-btn-delete">Delete</button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td><img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=80&w=1000" alt="Neon Genesis" class="admin-thumbnail"></td>
+                    <td>Neon Genesis</td>
+                    <td>Sci-Fi</td>
+                    <td>£95.99</td>
+                    <td>
+                      <button class="admin-btn admin-btn-edit">Edit</button>
+                      <button class="admin-btn admin-btn-delete">Delete</button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+        <section id="admin-add-product">
+          <div class="admin-glass-card">
+            <h4 class="admin-section-title">Add New Product</h4>
+            <form class="admin-form">
+              <div class="admin-form-group">
+                <label for="admin-product-name" class="admin-form-label">Product Name</label>
+                <input type="text" id="admin-product-name" class="admin-form-input" required>
+              </div>
+              <div class="admin-form-group">
+                <label for="admin-product-category" class="admin-form-label">Category</label>
+                <select id="admin-product-category" class="admin-form-select" required>
+                  <option value="">Select a category</option>
+                  <option value="cyberpunk">Cyberpunk</option>
+                  <option value="abstract">Abstract</option>
+                  <option value="scifi">Sci-Fi</option>
+                  <option value="minimalist">Minimalist</option>
+                </select>
+              </div>
+              <div class="admin-form-group">
+                <label for="admin-product-price" class="admin-form-label">Price</label>
+                <input type="number" id="admin-product-price" class="admin-form-input" step="0.01" required>
+              </div>
+              <div class="admin-form-group">
+                <label for="admin-product-description" class="admin-form-label">Description</label>
+                <textarea id="admin-product-description" class="admin-form-textarea" rows="3" required></textarea>
+              </div>
+              <div class="admin-form-group">
+                <label for="admin-product-image" class="admin-form-label">Product Image</label>
+                <input type="file" id="admin-product-image" class="admin-form-input" accept="image/*" required>
+              </div>
+              <button type="submit" class="admin-btn admin-btn-primary">Add Product</button>
+            </form>
+          </div>
+        </section>
+        <section id="admin-orders">
+          <div class="admin-glass-card">
+            <h4 class="admin-section-title">Recent Orders</h4>
+            <div class="admin-table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Date</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>#1001</td>
+                    <td>John Doe</td>
+                    <td>2023-05-15</td>
+                    <td>£185.97</td>
+                    <td><span class="admin-badge admin-badge-success">Completed</span></td>
+                    <td><button class="admin-btn admin-btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>#1002</td>
+                    <td>Jane Smith</td>
+                    <td>2023-05-14</td>
+                    <td>£95.99</td>
+                    <td><span class="admin-badge admin-badge-warning">Processing</span></td>
+                    <td><button class="admin-btn admin-btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>#1003</td>
+                    <td>Bob Johnson</td>
+                    <td>2023-05-13</td>
+                    <td>£75.99</td>
+                    <td><span class="admin-badge admin-badge-info">Shipped</span></td>
+                    <td><button class="admin-btn admin-btn-view">View</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+        <section id="admin-customers">
+          <div class="admin-glass-card">
+            <h4 class="admin-section-title">Customer List</h4>
+            <div class="admin-table-responsive">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Joined</th>
+                    <th>Orders</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>John Doe</td>
+                    <td>john@example.com</td>
+                    <td>2023-01-15</td>
+                    <td>5</td>
+                    <td><button class="admin-btn admin-btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>Jane Smith</td>
+                    <td>jane@example.com</td>
+                    <td>2023-02-20</td>
+                    <td>3</td>
+                    <td><button class="admin-btn admin-btn-view">View</button></td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Bob Johnson</td>
+                    <td>bob@example.com</td>
+                    <td>2023-03-10</td>
+                    <td>2</td>
+                    <td><button class="admin-btn admin-btn-view">View</button></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+  <footer class="admin-footer">
+    <div class="admin-footer-container">
+      <p class="admin-footer-text">&copy; 2025 NeoArt. All rights reserved.</p>
+      <nav class="admin-footer-nav">
+        <a href="#" class="admin-footer-link">Privacy Policy</a>
+        <a href="#" class="admin-footer-link">Terms of Service</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

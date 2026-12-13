@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeoArt | Products</title>
+  <link rel="stylesheet" href="styles/products.css" />
+</head>
+<body>
+  <nav class="product-navbar">
+    <div class="product-container">
+      <a class="product-brand" href="index.html">
+        <span class="product-neon-text">Neo</span>
+        <span class="product-gradient-text">Art</span>
+      </a>
+      <div class="product-navbar-collapse">
+        <ul class="product-nav-menu">
+          <li class="product-nav-item"><a class="product-nav-link" href="index.html">Home</a></li>
+          <li class="product-nav-item"><a class="product-nav-link active" href="products.html">Products</a></li>
+          <li class="product-nav-item"><a class="product-nav-link" href="login.html">Login</a></li>
+          <li class="product-nav-item"><a class="product-nav-link" href="register.html">Register</a></li>
+          <li class="product-nav-item"><a class="product-nav-link" href="cart.html">Cart</a></li>
+          <li class="product-nav-item"><a class="product-nav-link" href="admin.html">Admin</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <section class="product-page-header">
+    <div class="product-container">
+      <h1 class="product-gradient-text">Explore Our Collection</h1>
+    </div>
+  </section>
+  
+  <section class="product-products-section">
+    <div class="product-container">
+      <div class="product-row">
+        <aside class="product-col product-col-sidebar">
+          <div class="product-filters-sidebar product-glass-card">
+            <h4 class="product-filter-heading">Filters</h4>
+            <div class="product-filter-group">
+              <h5 class="product-filter-title">Categories</h5>
+              <div class="product-form-check">
+                <input class="product-form-check-input" type="radio" name="product-category" id="product-cyberpunk" />
+                <label class="product-form-check-label" for="product-cyberpunk">Cyberpunk</label>
+              </div>
+              <div class="product-form-check">
+                <input class="product-form-check-input" type="radio" name="product-category" id="product-abstract" />
+                <label class="product-form-check-label" for="product-abstract">Abstract</label>
+              </div>
+              <div class="product-form-check">
+                <input class="product-form-check-input" type="radio" name="product-category" id="product-scifi" />
+                <label class="product-form-check-label" for="product-scifi">Sci-Fi</label>
+              </div>
+              <div class="product-form-check">
+                <input class="product-form-check-input" type="radio" name="product-category" id="product-minimalist" />
+                <label class="product-form-check-label" for="product-minimalist">Minimalist</label>
+              </div>
+              <div class="product-form-check">
+                <input class="product-form-check-input" type="radio" name="product-category" id="product-futuristic" />
+                <label class="product-form-check-label" for="product-futuristic">Futuristic</label>
+              </div>
+            </div>
+            <div class="product-filter-group">
+              <h5 class="product-filter-title">Ratings</h5>
+              <div class="product-form-check">
+                <input class="product-form-check-input" type="radio" name="product-rating" id="product-rating5" />
+                <label class="product-form-check-label" for="product-rating5">5 Stars</label>
+              </div>
+              <div class="product-form-check">
+                <input class="product-form-check-input" type="radio" name="product-rating" id="product-rating4" />
+                <label class="product-form-check-label" for="product-rating4">4 Stars &amp; Up</label>
+              </div>
+              <div class="product-form-check">
+                <input class="product-form-check-input" type="radio" name="product-rating" id="product-rating3" />
+                <label class="product-form-check-label" for="product-rating3">3 Stars &amp; Up</label>
+              </div>
+            </div>
+            <button class="product-btn-primary product-apply-filters">Apply Filters</button>
+          </div>
+        </aside>
+        <div class="product-col product-col-products">
+          <div class="product-products-header product-glass-card">
+            <div class="product-header-row">
+              <div class="product-results-count">
+                <p>Showing 1-12 of 36 results</p>
+              </div>
+              <div class="product-sort-options">
+                <label for="product-sortBy">Sort by:</label>
+                <select class="product-form-select" id="product-sortBy">
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="rating">Rating</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="product-products-grid product-row">
+            <div class="product-col product-col-4">
+              <div class="product-product-card product-glass-card">
+                <div class="product-product-badge product-new-badge">New</div>
+                <a href="product-data.html" class="product-product-link">
+                  <div class="product-product-img-container">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000" alt="Cyberpunk City" class="product-product-img" />
+                    <div class="product-product-actions">
+                      <button class="product-action-btn"><span class="product-icon-heart">♡</span></button>
+                      <button class="product-action-btn"><span class="product-icon-eye">👁</span></button>
+                      <button class="product-action-btn"><span class="product-icon-cart-plus">＋</span></button>
+                    </div>
+                  </div>
+                  <div class="product-card-body">
+                    <div class="product-product-category">Cyberpunk</div>
+                    <h5 class="product-card-title">Cyberpunk City</h5>
+                    <div class="product-product-rating">
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-half"></span>
+                      <span>(4.5)</span>
+                    </div>
+                    <div class="product-product-price">
+                      <span class="product-price">£89.99</span>
+                      <span class="product-price-old">£119.99</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="product-card-footer">
+                  <a href="cart.html" class="product-btn product-btn-primary product-add-to-cart">Add to Cart</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-col product-col-4">
+              <div class="product-product-card product-glass-card">
+                <div class="product-product-badge product-sale-badge">-20%</div>
+                <a href="product-data.html" class="product-product-link">
+                  <div class="product-product-img-container">
+                    <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?q=80&w=1000" alt="Digital Dreams" class="product-product-img" />
+                    <div class="product-product-actions">
+                      <button class="product-action-btn"><span class="product-icon-heart">♡</span></button>
+                      <button class="product-action-btn"><span class="product-icon-eye">👁</span></button>
+                      <button class="product-action-btn"><span class="product-icon-cart-plus">＋</span></button>
+                    </div>
+                  </div>
+                  <div class="product-card-body">
+                    <div class="product-product-category">Abstract</div>
+                    <h5 class="product-card-title">Digital Dreams</h5>
+                    <div class="product-product-rating">
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star"></span>
+                      <span>(4.0)</span>
+                    </div>
+                    <div class="product-product-price">
+                      <span class="product-price">£75.99</span>
+                      <span class="product-price-old">£94.99</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="product-card-footer">
+                  <a href="cart.html" class="product-btn product-btn-primary product-add-to-cart">Add to Cart</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-col product-col-4">
+              <div class="product-product-card product-glass-card">
+                <a href="product-data.html" class="product-product-link">
+                  <div class="product-product-img-container">
+                    <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=80&w=1000" alt="Neon Genesis" class="product-product-img" />
+                    <div class="product-product-actions">
+                      <button class="product-action-btn"><span class="product-icon-heart">♡</span></button>
+                      <button class="product-action-btn"><span class="product-icon-eye">👁</span></button>
+                      <button class="product-action-btn"><span class="product-icon-cart-plus">＋</span></button>
+                    </div>
+                  </div>
+                  <div class="product-card-body">
+                    <div class="product-product-category">Sci-Fi</div>
+                    <h5 class="product-card-title">Neon Genesis</h5>
+                    <div class="product-product-rating">
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span>(5.0)</span>
+                    </div>
+                    <div class="product-product-price">
+                      <span class="product-price">£95.99</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="product-card-footer">
+                  <a href="cart.html" class="product-btn product-btn-primary product-add-to-cart">Add to Cart</a>
+                </div>
+              </div>
+            </div>
+            <div class="product-col product-col-4">
+              <div class="product-product-card product-glass-card">
+                <a href="product-data.html" class="product-product-link">
+                  <div class="product-product-img-container">
+                    <img src="https://images.unsplash.com/photo-1563089145-599997674d42?q=80&w=1000" alt="Cyber Horizon" class="product-product-img" />
+                    <div class="product-product-actions">
+                      <button class="product-action-btn"><span class="product-icon-heart">♡</span></button>
+                      <button class="product-action-btn"><span class="product-icon-eye">👁</span></button>
+                      <button class="product-action-btn"><span class="product-icon-cart-plus">＋</span></button>
+                    </div>
+                  </div>
+                  <div class="product-card-body">
+                    <div class="product-product-category">Cyberpunk</div>
+                    <h5 class="product-card-title">Cyber Horizon</h5>
+                    <div class="product-product-rating">
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-fill"></span>
+                      <span class="product-star-half"></span>
+                      <span>(4.7)</span>
+                    </div>
+                    <div class="product-product-price">
+                      <span class="product-price">£79.99</span>
+                    </div>
+                  </div>
+                </a>
+                <div class="product-card-footer">
+                  <a href="cart.html" class="product-btn product-btn-primary product-add-to-cart">Add to Cart</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <nav class="product-pagination">
+            <ul class="product-pagination-list">
+              <li class="product-page-item disabled">
+                <a class="product-page-link" href="#">&laquo;</a>
+              </li>
+              <li class="product-page-item active">
+                <a class="product-page-link" href="#">1</a>
+              </li>
+              <li class="product-page-item">
+                <a class="product-page-link" href="#">2</a>
+              </li>
+              <li class="product-page-item">
+                <a class="product-page-link" href="#">3</a>
+              </li>
+              <li class="product-page-item">
+                <a class="product-page-link" href="#">&raquo;</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </section>
+    <footer class="product-footer">
+      <div class="product-container">
+        <div class="product-footer-row">
+          <div class="product-footer-col">
+            <h5 class="product-gradient-text">NeoArt</h5>
+            <p>Bringing the future to your walls with cutting-edge digital art and futuristic posters.</p>
+            <div class="product-social-icons">
+              <a href="#" class="product-social-icon">F</a>
+              <a href="#" class="product-social-icon">I</a>
+              <a href="#" class="product-social-icon">T</a>
+              <a href="#" class="product-social-icon">P</a>
+            </div>
+          </div>
+          <div class="product-footer-col">
+            <h5 class="product-footer-heading">Products</h5>
+            <ul class="product-footer-links">
+              <li><a href="products.html">All Products</a></li>
+              <li><a href="products.html">New Arrivals</a></li>
+              <li><a href="products.html">Featured</a></li>
+              <li><a href="products.html">Collections</a></li>
+            </ul>
+          </div>
+          <div class="product-footer-col">
+            <h5 class="product-footer-heading">Account</h5>
+            <ul class="product-footer-links">
+              <li><a href="login.html">Login</a></li>
+              <li><a href="register.html">Register</a></li>
+              <li><a href="cart.html">View Cart</a></li>
+              <li><a href="#">Track Order</a></li>
+            </ul>
+          </div>
+          <div class="product-footer-col">
+            <h5 class="product-footer-heading">Contact Us</h5>
+            <ul class="product-footer-links product-contact-links">
+              <li>1 Royal Mile, Edinburgh, Scotland, UK</li>
+              <li>info@neoart.com</li>
+              <li>+44 7700 900123</li>
+            </ul>
+          </div>
+        </div>
+        <hr class="product-footer-divider" />
+        <div class="product-footer-bottom">
+          <div class="product-footer-bottom-left">
+            <p>&copy; 2025 NeoArt. All rights reserved.</p>
+          </div>
+          <div class="product-footer-bottom-right">
+            <ul class="product-footer-bottom-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

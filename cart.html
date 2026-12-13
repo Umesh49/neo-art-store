@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeoArt | Shopping Cart</title>
+    <link rel="stylesheet" href="styles/cart.css" />
+  </head>
+  <body>
+    <nav class="cart-navbar">
+      <div class="cart-container">
+        <a class="cart-navbar-brand" href="index.html">
+          <span class="cart-neon-text">Neo</span>
+          <span class="cart-gradient-text">Art</span>
+        </a>
+        <ul class="cart-nav-menu">
+          <li class="cart-nav-item"><a class="cart-nav-link" href="index.html">Home</a></li>
+          <li class="cart-nav-item"><a class="cart-nav-link" href="products.html">Products</a></li>
+          <li class="cart-nav-item"><a class="cart-nav-link" href="login.html">Login</a></li>
+          <li class="cart-nav-item"><a class="cart-nav-link" href="register.html">Register</a></li>
+          <li class="cart-nav-item">
+            <a class="cart-nav-link active" href="cart.html">
+              <span class="cart-icon">&#128722;</span> Cart <span class="cart-badge">3</span>
+            </a>
+          </li>
+          <li class="cart-nav-item"><a class="cart-nav-link" href="admin.html">Admin</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="cart-page-header">
+      <div class="cart-container">
+        <h1 class="cart-gradient-text">Your Shopping Cart</h1>
+      </div>
+    </section>
+
+    <section class="cart-section">
+      <div class="cart-container">
+        <div class="cart-row">
+          <div class="cart-column cart-column-left">
+            <div class="cart-glass-card cart-items">
+              <h4 class="cart-section-title">Cart Items (3)</h4>
+              <div class="cart-item">
+                <div class="cart-item-row">
+                  <div class="cart-item-col cart-item-col-img">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000" alt="Cyberpunk City" class="cart-img">
+                  </div>
+                  <div class="cart-item-col cart-item-col-details">
+                    <h5 class="cart-product-title">Cyberpunk City</h5>
+                    <p class="cart-product-category">Cyberpunk</p>
+                    <p class="cart-product-size">Size: 18"x24"</p>
+                  </div>
+                  <div class="cart-item-col cart-item-col-price">
+                    <span class="cart-price">£89.99</span>
+                  </div>
+                  <div class="cart-item-col cart-item-col-quantity">
+                    <div class="cart-quantity-control">
+                      <button class="cart-quantity-btn cart-decrease">-</button>
+                      <input type="number" class="cart-quantity-input" value="1" min="1">
+                      <button class="cart-quantity-btn cart-increase">+</button>
+                    </div>
+                  </div>
+                  <div class="cart-item-col cart-item-col-remove">
+                    <button class="cart-remove-btn">&#128465; Remove</button>
+                  </div>
+                </div>
+              </div>
+              <hr class="cart-divider">
+              <div class="cart-item">
+                <div class="cart-item-row">
+                  <div class="cart-item-col cart-item-col-img">
+                    <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?q=80&w=1000" alt="Digital Dreams" class="cart-img">
+                  </div>
+                  <div class="cart-item-col cart-item-col-details">
+                    <h5 class="cart-product-title">Digital Dreams</h5>
+                    <p class="cart-product-category">Abstract</p>
+                    <p class="cart-product-size">Size: 12"x16"</p>
+                  </div>
+                  <div class="cart-item-col cart-item-col-price">
+                    <span class="cart-price">£70.59</span>
+                  </div>
+                  <div class="cart-item-col cart-item-col-quantity">
+                    <div class="cart-quantity-control">
+                      <button class="cart-quantity-btn cart-decrease">-</button>
+                      <input type="number" class="cart-quantity-input" value="1" min="1">
+                      <button class="cart-quantity-btn cart-increase">+</button>
+                    </div>
+                  </div>
+                  <div class="cart-item-col cart-item-col-remove">
+                    <button class="cart-remove-btn">&#128465; Remove</button>
+                  </div>
+                </div>
+              </div>
+              <hr class="cart-divider">
+              <div class="cart-item">
+                <div class="cart-item-row">
+                  <div class="cart-item-col cart-item-col-img">
+                    <img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?q=80&w=1000" alt="Neon Genesis" class="cart-img">
+                  </div>
+                  <div class="cart-item-col cart-item-col-details">
+                    <h5 class="cart-product-title">Neon Genesis</h5>
+                    <p class="cart-product-category">Sci-Fi</p>
+                    <p class="cart-product-size">Size: 24"x36"</p>
+                  </div>
+                  <div class="cart-item-col cart-item-col-price">
+                    <span class="cart-price">£69.69</span>
+                  </div>
+                  <div class="cart-item-col cart-item-col-quantity">
+                    <div class="cart-quantity-control">
+                      <button class="cart-quantity-btn cart-decrease">-</button>
+                      <input type="number" class="cart-quantity-input" value="1" min="1">
+                      <button class="cart-quantity-btn cart-increase">+</button>
+                    </div>
+                  </div>
+                  <div class="cart-item-col cart-item-col-remove">
+                    <button class="cart-remove-btn">&#128465; Remove</button>
+                  </div>
+                </div>
+              </div>
+              <div class="cart-actions">
+                <div class="cart-action-buttons">
+                  <a href="products.html" class="cart-continue-btn">&#8592; Continue Shopping</a>
+                  <button class="cart-clear-btn">&#128465; Clear Cart</button>
+                </div>
+              </div>
+            </div>
+            <div class="cart-glass-card cart-coupon-section">
+              <h5 class="cart-section-title">Apply Coupon</h5>
+              <form class="cart-coupon-form">
+                <input type="text" class="cart-coupon-input" placeholder="Enter coupon code">
+                <button type="submit" class="cart-coupon-btn">Apply</button>
+              </form>
+            </div>
+          </div>
+          <div class="cart-column cart-column-right">
+            <div class="cart-glass-card cart-order-summary">
+              <h4 class="cart-section-title">Order Summary</h4>
+              <div class="cart-summary-item">
+                <span>Subtotal</span>
+                <span class="cart-total">£300.57</span>
+              </div>
+              <div class="cart-summary-item">
+                <span>Shipping</span>
+                <span>£12.99</span>
+              </div>
+              <div class="cart-summary-item">
+                <span>Tax</span>
+                <span>£21.00</span>
+              </div>
+              <div class="cart-summary-item">
+                <span>Discount</span>
+                <span class="cart-discount">-£0.00</span>
+              </div>
+              <hr>
+              <div class="cart-summary-total">
+                <span class="cart-total-label">Total</span>
+                <span class="cart-total-amount cart-gradient-text">£334</span>
+              </div>
+              <button class="cart-checkout-btn">Proceed to Checkout</button>
+              <div class="cart-payment-methods">
+                <p>We Accept</p>
+                <div class="cart-payment-icons">
+                  <span class="cart-payment-icon">&#128179;</span>
+                  <span class="cart-payment-icon">&#x1F4B3;</span>
+                  <span class="cart-payment-icon">&#128176;</span>
+                  <span class="cart-payment-icon">&#x20BF;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cart-related-products">
+      <div class="cart-container">
+        <h3 class="cart-section-title">You May Also Like</h3>
+        <div class="cart-row cart-related-row">
+          <div class="cart-col cart-col-3">
+            <div class="cart-product-card cart-glass-card">
+              <div class="cart-product-img-container">
+                <img src="https://images.unsplash.com/photo-1563089145-599997674d42?q=80&w=1000" alt="Cyber Horizon" class="cart-product-img">
+                <div class="cart-product-actions">
+                  <button class="cart-action-btn">&#9829;</button>
+                  <button class="cart-action-btn">&#128065;</button>
+                  <button class="cart-action-btn">&#128722;</button>
+                </div>
+              </div>
+              <div class="cart-card-body">
+                <h5 class="cart-card-title">Cyber Horizon</h5>
+                <div class="cart-product-price">
+                  <span class="cart-price">£79.99</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="cart-col cart-col-3">
+            <div class="cart-product-card cart-glass-card">
+              <div class="cart-product-img-container">
+                <img src="https://images.unsplash.com/photo-1604871000636-074fa5117945?q=80&w=1000" alt="Abstract Waves" class="cart-product-img">
+                <div class="cart-product-actions">
+                  <button class="cart-action-btn">&#9829;</button>
+                  <button class="cart-action-btn">&#128065;</button>
+                  <button class="cart-action-btn">&#128722;</button>
+                </div>
+              </div>
+              <div class="cart-card-body">
+                <h5 class="cart-card-title">Abstract Waves</h5>
+                <div class="cart-product-price">
+                  <span class="cart-price">£65.99</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="cart-col cart-col-3">
+            <div class="cart-product-card cart-glass-card">
+              <div class="cart-product-img-container">
+                <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?q=80&w=1000" alt="Space Odyssey" class="cart-product-img">
+                <div class="cart-product-actions">
+                  <button class="cart-action-btn">&#9829;</button>
+                  <button class="cart-action-btn">&#128065;</button>
+                  <button class="cart-action-btn">&#128722;</button>
+                </div>
+              </div>
+              <div class="cart-card-body">
+                <h5 class="cart-card-title">Space Odyssey</h5>
+                <div class="cart-product-price">
+                  <span class="cart-price">£84.99</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="cart-col cart-col-3">
+            <div class="cart-product-card cart-glass-card">
+              <div class="cart-product-img-container">
+                <img src="https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=1000" alt="Minimal Future" class="cart-product-img">
+                <div class="cart-product-actions">
+                  <button class="cart-action-btn">&#9829;</button>
+                  <button class="cart-action-btn">&#128065;</button>
+                  <button class="cart-action-btn">&#128722;</button>
+                </div>
+              </div>
+              <div class="cart-card-body">
+                <h5 class="cart-card-title">Minimal Future</h5>
+                <div class="cart-product-price">
+                  <span class="cart-price">£59.99</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="cart-footer">
+      <div class="cart-container">
+        <div class="cart-footer-row">
+          <div class="cart-footer-col">
+            <h5 class="cart-gradient-text">NeoArt</h5>
+            <p>Bringing the future to your walls with cutting-edge digital art and futuristic posters.</p>
+            <div class="cart-social-icons">
+              <a href="#" class="cart-social-icon">&#xf09a;</a>
+              <a href="#" class="cart-social-icon">&#xf16d;</a>
+              <a href="#" class="cart-social-icon">&#xf099;</a>
+              <a href="#" class="cart-social-icon">&#xf0d2;</a>
+            </div>
+          </div>
+          <div class="cart-footer-col">
+            <h5 class="cart-footer-heading">Products</h5>
+            <ul class="cart-footer-links">
+              <li><a href="products.html">All Products</a></li>
+              <li><a href="products.html">New Arrivals</a></li>
+              <li><a href="products.html">Featured</a></li>
+              <li><a href="products.html">Collections</a></li>
+            </ul>
+          </div>
+          <div class="cart-footer-col">
+            <h5 class="cart-footer-heading">Account</h5>
+            <ul class="cart-footer-links">
+              <li><a href="login.html">Login</a></li>
+              <li><a href="register.html">Register</a></li>
+              <li><a href="cart.html">View Cart</a></li>
+              <li><a href="#">Track Order</a></li>
+            </ul>
+          </div>
+          <div class="cart-footer-col">
+            <h5 class="cart-footer-heading">Contact Us</h5>
+            <ul class="cart-footer-links cart-contact-links">
+              <li>&#x1F4CD; 1 Royal Mile, Edinburgh, Scotland, UK</li>
+              <li>&#x2709; info@neoart.com</li>
+              <li>&#x260E; +44 7700 900123</li>
+            </ul>
+          </div>
+        </div>
+        <hr class="cart-footer-divider">
+        <div class="cart-footer-bottom">
+          <div class="cart-footer-bottom-left">
+            <p>&copy; 2025 NeoArt. All rights reserved.</p>
+          </div>
+          <div class="cart-footer-bottom-right">
+            <ul class="cart-footer-bottom-links">
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
